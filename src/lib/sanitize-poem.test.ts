@@ -24,7 +24,7 @@ function sanitiseAsSharePage(html: string): string {
     RETURN_DOM_FRAGMENT: true,
   });
   const container = window.document.createElement("div");
-  container.appendChild(fragment);
+  if (fragment) container.appendChild(fragment);
   return container.innerHTML;
 }
 
