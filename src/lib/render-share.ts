@@ -48,7 +48,11 @@ export function sanitizeSharedPoemHtml(rawHtml: string): string {
   });
 
   const container = document.createElement("div");
-  container.appendChild(clean);
+  // `clean` is only `null` when DOMPurify can't parse `rawHtml` at all (e.g.
+  // malformed XHTML); `renderSharedPoemHtml`'s caller already degrades to a
+  // friendly message for unparseable source, so an empty container here is
+  // consistent with that posture rather than a case to special-case further.
+  if (clean) container.appendChild(clean);
 
   container
     .querySelectorAll<HTMLButtonElement>(".song-embed-btn[data-embed-src]")
