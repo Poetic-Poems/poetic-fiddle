@@ -104,10 +104,10 @@ export default function PrivacyPolicy() {
             Cookies and tracking
           </h2>
           <p>
-            We set only the essential cookie our authentication provider
-            (Supabase) uses to keep you signed in. We use no third-party
-            analytics or advertising trackers, so no cookie-consent banner is
-            needed.
+            We don&rsquo;t set any cookies — our authentication provider
+            (Supabase) keeps you signed in using your browser&rsquo;s local
+            storage. We use no third-party analytics or advertising trackers, so
+            no cookie-consent banner is needed.
           </p>
         </section>
 
